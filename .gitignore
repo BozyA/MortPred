@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Trained models / generated artifacts
+*.joblib
+confusion_matrix.png
+feature_importances.png
+mortality_forecast.png
+
+# Dataset (not distributed with the repo)
+Florida_Panther_Mortality.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
